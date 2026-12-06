@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Service Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="booking-container">
+
+        <h1>Book Your Appointment</h1>
+        <p class="subtitle">Get Professional Healthcare Services</p>
+
+        <form>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="input-group">
+                <label>Select Health Service</label>
+                <select required>
+                    <option value="">Choose a Service</option>
+                    <option>General Physician</option>
+                    <option>Heart Specialist</option>
+                    <option>Skin Specialist</option>
+                    <option>Dental Care</option>
+                    <option>Eye Specialist</option>
+                    <option>Diabetes Care</option>
+                    <option>Mental Health</option>
+                    <option>Physiotherapy</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Appointment Date</label>
+                <input type="date" required>
+            </div>
+
+            <div class="input-group">
+                <label>Appointment Time</label>
+                <input type="time" required>
+            </div>
+
+            <div class="input-group">
+                <label>Describe Your Health Problem</label>
+                <textarea rows="4" placeholder="Write your health concern..."></textarea>
+            </div>
+
+            <button type="submit"><a class="ill" href="./index.html">Confirm Booking</a></button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

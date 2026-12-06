@@ -1,0 +1,1143 @@
+/* 1. Universal styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* 2. Navbar */
+.navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 5%;
+    background-color: #FFFFFF;
+}
+
+.logo {
+    height: 65px;
+    max-width: 180px;
+    object-fit: contain;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.add,
+.link1,
+.link2 {
+    color: #555555;
+    text-decoration: none;
+    padding: 10px 12px;
+    transition: color 0.3s ease;
+}
+
+.add:hover,
+.link1:hover,
+.link2:hover {
+    color: #1D5FA8;
+}
+
+/* Navbar buttons */
+.white-btn,
+.blue-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 1px solid #1D5FA8;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.white-btn {
+    background-color: #FFFFFF;
+    color: #1D5FA8;
+}
+
+.blue-btn {
+    background-color: #1D5FA8;
+    color: #FFFFFF;
+}
+
+.white-btn:hover {
+    background-color: #EAF2FA;
+}
+
+.blue-btn:hover {
+    background-color: #0F4D8A;
+}
+
+/* 3. Home page / Hero section */
+.div1 {
+    float: left;
+    width: 55%;
+    padding: 25px 0 25px 3%;
+}
+
+.div2 {
+    float: right;
+    width: 42%;
+    padding: 20px 3% 20px 0;
+}
+
+.div1::after,
+.div2::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.headding1 {
+    color: #0F2A4A;
+    font-size: 36px;
+    line-height: 1.25;
+    margin: 15px 0 12px;
+}
+
+.para1 {
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 12px 0 20px;
+}
+
+.pic1 {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 350px;
+    object-fit: contain;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    max-width: 460px;
+    height: 56px;
+    margin: 20px 0;
+    padding: 0 16px;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 14px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+}
+
+.search-box input::placeholder {
+    color: #999999;
+}
+
+.search-btn {
+    flex-shrink: 0;
+    border: none;
+    background: transparent;
+    color: #555555;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+.headding2 {
+    color: #0F2A4A;
+    margin: 20px 0 10px;
+}
+
+.btn1,
+.btn2 {
+    display: inline-block;
+    padding: 11px 24px;
+    margin: 12px 10px 0 0;
+    border: 1px solid #1D5FA8;
+    border-radius: 10px;
+    background-color: #1D5FA8;
+    color: #FFFFFF;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn1:hover,
+.btn2:hover {
+    background-color: #0F4D8A;
+}
+
+.bb {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Clear floats after the home hero columns */
+.home-clearfix::after,
+main::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* 4. Services and health service cards */
+.services {
+    width: 100%;
+    padding: 50px 5%;
+    background-color: #F5F8FC;
+}
+
+.services h1 {
+    margin-bottom: 10px;
+    color: #0F2A4A;
+    font-size: 35px;
+    text-align: center;
+}
+
+.subtitle {
+    margin: 0 auto 35px;
+    color: #555555;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    width: calc((100% - 50px) / 3);
+    min-width: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+.content h2 {
+    margin-bottom: 12px;
+    color: #1D5FA8;
+    font-size: 21px;
+}
+
+.content p {
+    min-height: 75px;
+    margin-bottom: 14px;
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.content h4 {
+    margin-bottom: 15px;
+    color: #1D5FA8;
+}
+
+.card button,
+.card .book-btn {
+    display: inline-block;
+    padding: 11px 24px;
+    border: none;
+    border-radius: 7px;
+    background-color: #1D5FA8;
+    color: #FFFFFF;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+.card:hover img {
+    transform: scale(1.06);
+}
+
+.card button:hover,
+.card .book-btn:hover {
+    background-color: #0F4D8A;
+}
+
+/* 5. Booking form
+   Keep these styles limited to booking elements.
+   Do not apply flex to the whole body. */
+.booking-container {
+    width: 100%;
+    max-width: 550px;
+    margin: 45px auto;
+    padding: 35px;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.booking-container:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.17);
+}
+
+.booking-container h1 {
+    margin-bottom: 10px;
+    color: #0F2A4A;
+    text-align: center;
+}
+
+.booking-container .subtitle {
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.booking-container label {
+    display: block;
+    margin-bottom: 8px;
+    color: #1D5FA8;
+    font-weight: bold;
+}
+
+.booking-container input,
+.booking-container select,
+.booking-container textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 7px;
+    outline: none;
+    background-color: #FFFFFF;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-container input:focus,
+.booking-container select:focus,
+.booking-container textarea:focus {
+    border-color: #1D5FA8;
+    box-shadow: 0 0 5px rgba(29, 95, 168, 0.25);
+}
+
+.booking-container textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.booking-container button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background-color: #1D5FA8;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.booking-container button:hover {
+    background-color: #0F4D8A;
+}
+
+/* 6. Tablet screens */
+@media screen and (max-width: 900px) {
+    .navbar {
+        padding: 15px 3%;
+    }
+
+    .div1,
+    .div2 {
+        width: 50%;
+    }
+
+    .headding1 {
+        font-size: 30px;
+    }
+
+    .card {
+        width: calc((100% - 25px) / 2);
+    }
+}
+
+/* 7. Mobile screens */
+@media screen and (max-width: 767px) {
+    .navbar {
+        flex-direction: column;
+        padding: 12px 15px;
+    }
+
+    .logo {
+        height: 55px;
+    }
+
+    .nav-buttons {
+        width: 100%;
+        gap: 7px;
+    }
+
+    .add,
+    .link1,
+    .link2 {
+        padding: 7px;
+    }
+
+    .white-btn,
+    .blue-btn {
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
+    .div1,
+    .div2 {
+        float: none;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .headding1 {
+        margin: 5px 0 12px;
+        font-size: 27px;
+    }
+
+    .para1 {
+        margin: 10px 0 18px;
+        font-size: 16px;
+    }
+
+    .pic1 {
+        height: auto;
+        max-height: 330px;
+        margin: 0 auto;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 100%;
+        margin: 18px 0;
+    }
+
+    .headding2 {
+        font-size: 22px;
+    }
+
+    .services {
+        padding: 35px 5%;
+    }
+
+    .services h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .card img {
+        height: 195px;
+    }
+
+    .booking-container {
+        width: 100%;
+        margin: 25px auto;
+        padding: 22px;
+    }
+
+    .booking-container h1 {
+        font-size: 25px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* 2. NAVBAR */
+.navbar {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 5%;
+    background-color: #FFFFFF;
+}
+
+.logo {
+    height: 70px;
+    max-width: 180px;
+    object-fit: contain;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.add,
+.link1,
+.link2 {
+    color: #555555;
+    text-decoration: none;
+    padding: 10px;
+    transition: color 0.3s ease;
+}
+
+.add:hover,
+.link1:hover,
+.link2:hover {
+    color: #1D5FA8;
+}
+
+.white-btn,
+.blue-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 1px solid #1D5FA8;
+    border-radius: 11px;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.white-btn {
+    background-color: #FFFFFF;
+    color: #1D5FA8;
+}
+
+.blue-btn {
+    background-color: #1D5FA8;
+    color: #FFFFFF;
+}
+
+.white-btn:hover {
+    background-color: #EAF2FA;
+}
+
+.blue-btn:hover {
+    background-color: #0F4D8A;
+}
+
+/* 3. HOME PAGE - TEXT AND IMAGE SECTION */
+.div1 {
+    float: left;
+    width: 55%;
+    padding: 25px 0 25px 3%;
+}
+
+.div2 {
+    float: right;
+    width: 42%;
+    padding: 20px 3% 20px 0;
+}
+
+.headding1 {
+    color: #0F2A4A;
+    font-size: 36px;
+    line-height: 1.25;
+    margin: 15px 0 12px;
+}
+
+.para1 {
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 12px 0 20px;
+}
+
+.pic1 {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 350px;
+    object-fit: contain;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    max-width: 460px;
+    height: 56px;
+    margin: 20px 0;
+    padding: 0 16px;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 17px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #333333;
+    font-size: 16px;
+}
+
+.search-box input::placeholder {
+    color: #999999;
+}
+
+.search-btn {
+    flex-shrink: 0;
+    border: none;
+    background: transparent;
+    color: #555555;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.headding2 {
+    margin: 20px 0 10px;
+    color: #0F2A4A;
+}
+
+.btn1,
+.btn2 {
+    display: inline-block;
+    padding: 10px 25px;
+    margin: 15px 10px 0 0;
+    border: 1px solid #1D5FA8;
+    border-radius: 11px;
+    background-color: #1D5FA8;
+    color: #FFFFFF;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn1:hover,
+.btn2:hover {
+    background-color: #0F4D8A;
+}
+
+.bb {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Clear the floated home-page columns */
+.home-clearfix::after,
+main::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* 4. SERVICES / HEALTH SERVICES SECTION */
+.services {
+    width: 100%;
+    padding: 50px 5%;
+    background-color: #F5F8FC;
+}
+
+.services h1 {
+    margin-bottom: 10px;
+    color: #0F2A4A;
+    font-size: 35px;
+    text-align: center;
+}
+
+.subtitle {
+    margin: 0 auto 35px;
+    color: #555555;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    width: calc((100% - 50px) / 3);
+    min-width: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+.content h2 {
+    margin-bottom: 12px;
+    color: #1D5FA8;
+    font-size: 21px;
+}
+
+.content p {
+    min-height: 90px;
+    margin-bottom: 12px;
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.content h4 {
+    margin-bottom: 15px;
+    color: #1D5FA8;
+}
+
+/* Card buttons only - avoids changing every button on the website */
+.card button,
+.card .book-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1D5FA8;
+    color: #FFFFFF;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.22);
+}
+
+.card:hover img {
+    transform: scale(1.08);
+}
+
+.card button:hover,
+.card .book-btn:hover {
+    background-color: #0F4D8A;
+    transform: scale(1.05);
+}
+
+/* 5. BOOKING FORM */
+.booking-container {
+    width: 100%;
+    max-width: 550px;
+    margin: 45px auto;
+    padding: 35px;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    transition: 0.4s ease;
+}
+
+.booking-container:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+}
+
+.booking-container h1 {
+    margin-bottom: 10px;
+    color: #0F2A4A;
+    text-align: center;
+}
+
+.booking-container .subtitle {
+    margin-bottom: 25px;
+    color: #555555;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.booking-container label {
+    display: block;
+    margin-bottom: 8px;
+    color: #1D5FA8;
+    font-weight: bold;
+}
+
+.booking-container input,
+.booking-container select,
+.booking-container textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 7px;
+    outline: none;
+    color: #333333;
+    background-color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.booking-container input:focus,
+.booking-container select:focus,
+.booking-container textarea:focus {
+    border-color: #1D5FA8;
+    box-shadow: 0 0 5px rgba(29, 95, 168, 0.3);
+}
+
+.booking-container textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.booking-container button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background-color: #1D5FA8;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.booking-container button:hover {
+    background-color: #0F4D8A;
+    transform: scale(1.02);
+}
+
+/* 6. TABLET RESPONSIVE */
+@media screen and (max-width: 900px) {
+    .navbar {
+        padding: 15px 3%;
+    }
+
+    .div1,
+    .div2 {
+        width: 50%;
+    }
+
+    .headding1 {
+        font-size: 30px;
+    }
+
+    .card {
+        width: calc((100% - 25px) / 2);
+    }
+}
+
+/* 7. MOBILE RESPONSIVE */
+@media screen and (max-width: 767px) {
+    .navbar {
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    .logo {
+        height: 55px;
+    }
+
+    .nav-buttons {
+        width: 100%;
+        justify-content: center;
+        gap: 7px;
+    }
+
+    .add,
+    .link1,
+    .link2 {
+        padding: 7px;
+    }
+
+    .white-btn,
+    .blue-btn {
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
+    .div1,
+    .div2 {
+        float: none;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .headding1 {
+        margin: 5px 0 12px;
+        font-size: 27px;
+    }
+
+    .para1 {
+        margin: 10px 0 18px;
+        font-size: 16px;
+    }
+
+    .pic1 {
+        height: auto;
+        max-height: 330px;
+        margin: 0 auto;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 100%;
+        margin: 18px 0;
+    }
+
+    .headding2 {
+        font-size: 22px;
+    }
+
+    .btn1,
+    .btn2 {
+        margin: 12px 8px 0 0;
+        padding: 10px 18px;
+    }
+
+    .services {
+        padding: 30px 5%;
+    }
+
+    .services h1 {
+        font-size: 27px;
+    }
+
+    .card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .card img {
+        height: 190px;
+    }
+
+    .booking-container {
+        width: calc(100% - 30px);
+        margin: 25px auto;
+        padding: 22px;
+    }
+
+    .booking-container h1 {
+        font-size: 25px;
+    }
+
+    .booking-container input,
+    .booking-container select,
+    .booking-container textarea {
+        font-size: 13px;
+    }
+}
+
+
+.didd {
+    color: white;
+    text-decoration: none;
+}
+
+.ill {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Booking Section */
+
+.booking {
+    background-color: #f4f8fc;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.booking-container {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.booking-container h1 {
+    text-align: center;
+    color: #1D5FA8;
+    margin-bottom: 10px;
+}
+
+.booking-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.booking-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.booking-container label {
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 8px;
+    margin-top: 12px;
+}
+
+.booking-container input,
+.booking-container select,
+.booking-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.booking-container input:focus,
+.booking-container select:focus,
+.booking-container textarea:focus {
+    border-color: #1D5FA8;
+    box-shadow: 0 0 5px rgba(29, 95, 168, 0.2);
+}
+
+.booking-container textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    background-color: #1D5FA8;
+    color: white;
+    border: none;
+    padding: 14px;
+    margin-top: 25px;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #164779;
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    .booking {
+        padding: 30px 15px;
+    }
+
+    .booking-container {
+        padding: 22px;
+    }
+
+    .booking-container h1 {
+        font-size: 24px;
+    }
+
+}
+
+
+.ee {
+    color: white;
+    text-decoration: none;
+}
+
+.gg {
+    color: white;
+    text-decoration: none;
+}
